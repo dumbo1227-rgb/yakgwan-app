@@ -1,0 +1,29 @@
+{
+ "name": "약관 담보 찾기",
+ "short_name": "약관담보",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
+ "lang": "ko",
+ "description": "생명·손해보험 판매상품 약관의 보험금 지급사유 검색 (지에이코리아 상품·교육팀)",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
