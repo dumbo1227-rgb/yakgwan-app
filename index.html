@@ -304,7 +304,7 @@ async function ask(){const q=$('aq').value.trim();if(!q||busy||!SAMPLE)return;bu
 $('af').addEventListener('submit',e=>{e.preventDefault();ask()});
 $('aq').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask()}});
 $('aq').addEventListener('input',()=>{const a=$('aq');a.style.height='auto';a.style.height=Math.min(a.scrollHeight,160)+'px'});
-if(!(window.claude&&typeof window.claude.use==='function')){document.querySelectorAll('.askt').forEach(b=>{b.hidden=false;b.onclick=e=>{e.stopPropagation();window.open('https://claude.ai/artifact/Jr34hv7zTWiFSjB9JPdZ6T','_blank')}})}
+if(!(window.claude&&typeof window.claude.use==='function')){document.querySelectorAll('.tabs').forEach(t=>t.style.display='none')}
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');
 if(window.claude&&typeof window.claude.use==='function'){window.claude.use('sample').then(s=>{if(s){SAMPLE=s;document.querySelectorAll('.askt').forEach(b=>b.hidden=false)}}).catch(()=>{})}
 syncCo();fillProd();
